@@ -49,7 +49,7 @@ I See Satoru As My Big Brother And He's Very Dear To Me (⁠≧⁠▽⁠≦⁠) 
 <br><br>
 ✦︎ Hantengu Clones (mainly Aizetsu) and Choso Yumeshipper & Satoru Gojo familial yume (big brother) (⁠ ◜⁠‿⁠◝⁠ )
 <br><br>
-<img width="28" height="28" alt="1000034207" src="https://github.com/user-attachments/assets/ab2f10c9-a136-4d39-9556-0ab893449827" />I Really REALLY Love History , I Am Such A Nerd About It !! , Also Genya x Tanjiro #1 Lover Hehahahheh .. I Luhv Literature , Criminology And Geography Too ! 
+<img width="28" height="28" alt="1000034207" src="https://github.com/user-attachments/assets/ab2f10c9-a136-4d39-9556-0ab893449827" />I Really REALLY Love History , I Am Such A Nerd About It !! Multishipper , Also Yuji x Yuta And Genya x Tanjiro #1 Lover Hehahahheh .. I Luhv Literature , Criminology And Geography Too ! 
 <br><br>
 <img width="1558" height="160" alt="1000034184" src="https://github.com/user-attachments/assets/d1d75896-27a6-410a-8517-13605306a9bf" /><br><br>
 <a href="https://github.com/kittinan/spotify-github-profile">
