@@ -24,7 +24,7 @@ INFJ ,, 4teen!! ;
 <img width="24" height="24" alt="1000034208" src="https://github.com/user-attachments/assets/cfb453d1-4997-4735-8bad-a87269617da6" />
 / 
 <img width="24" height="24" alt="1000034209" src="https://github.com/user-attachments/assets/e74307dc-474b-41ff-b547-ee3994eb96b3" />
-:: Hungarian !!<br><br>
+:: Hungarian , sx469 !!<br><br>
 
 <img width="1558" height="160" alt="1000034184" src="https://github.com/user-attachments/assets/940680d1-e11f-476c-86b7-951bfd6812cb" /><br><br>
 
