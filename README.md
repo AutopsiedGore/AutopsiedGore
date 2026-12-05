@@ -1,3 +1,4 @@
+messy asf , rmk in progress!
 <div align="center"><img src="https://komarev.com/ghpvc/?username=AutopsiedGore&label=Lotuses&color=A14F4B&style=flat" alt="Lotuses" /><br><br>
 
 <img src="https://github.com/user-attachments/assets/268362e7-8d2d-48f8-bd09-f55e6dd22dc5" /><br><br>
