@@ -7,8 +7,7 @@
 <img width="30" height="23" alt="1000034198" src="https://github.com/user-attachments/assets/085c5a15-52ad-4a47-a471-d346ee805259" /><br><br><br>
 
 <img src="https://github.com/user-attachments/assets/2a41fa78-4575-40ea-babd-bcffe9dc9623" alt="Decoration" />
-ᛝ <strong>They</strong> 𝜗 **Any** ᛝ
-<img src="https://github.com/user-attachments/assets/6ed3e34c-ae33-490e-8746-8319f2b59352" alt="Decoration" />
+ᛝ <strong>They</strong> 𝜗 Anyᛝ
 <img src="https://github.com/user-attachments/assets/a6794ac4-82c8-4f40-bbb2-0572933410f1" alt="Decoration" /><br><br>
 
 Feel Free To Interact Or Cuddle Anytime (⁠.⁠ ❛⁠ ᴗ⁠ ❛⁠.⁠)
