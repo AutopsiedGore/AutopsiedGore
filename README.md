@@ -13,8 +13,6 @@ messy asf , rmk in progress!
 
 Feel Free To Interact Or Cuddle Anytime (⁠.⁠ ❛⁠ ᴗ⁠ ❛⁠.⁠)
 <br><br>
-✦︎ 𝙈𝙤𝙨𝙩 𝙊𝙛 𝙏𝙝𝙚 𝙏𝙞𝙢𝙚 𝙄'𝙢 𝘼𝙡𝙤𝙣𝙚 𝙎𝙤 𝙄'𝙙 𝙍𝙚𝙖𝙡𝙡𝙮 𝘼𝙥𝙥𝙧𝙚𝙘𝙞𝙖𝙩𝙚 𝘼𝙣𝙮𝙗𝙤𝙙𝙮'𝙨 𝘾𝙤𝙢𝙥𝙖𝙣𝙮 (⁠-⁠_⁠-⁠;⁠)⁠・⁠・⁠・
-<br><br>
 <img src="https://github.com/user-attachments/assets/94b1bd3b-1044-4955-9265-dafebebcd265" /><img  src="https://github.com/user-attachments/assets/d1d75896-27a6-410a-8517-13605306a9bf" /><br><br>
 
 ⤿ Socially Awkward And Can Come Off As Dry At First , But I'm Trying My Best To Have A Good First Impression ! I Really Enjoy Being Accompanied Despite Having Social Anxiety . I Tend To Lack Empathy , And I Can Be A Selfish Person Sometimes , But Please Don't Take It To Heart , I Don't Intend On Hurting Anybody . It's Just Something I Formed As A Defense Mechanism , You're Not To Blame At All . Every Compliment I Recieve For My Skins Are Heavily Appreciated , It Cheers Me Up So So Much . (⁠ㆁ⁠ω⁠ㆁ⁠)
