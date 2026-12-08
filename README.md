@@ -15,7 +15,7 @@ Feel Free To Interact Or Cuddle Anytime (⁠.⁠ ❛⁠ ᴗ⁠ ❛⁠.⁠)
 <br><br>
 <img src="https://github.com/user-attachments/assets/94b1bd3b-1044-4955-9265-dafebebcd265" /><img  src="https://github.com/user-attachments/assets/d1d75896-27a6-410a-8517-13605306a9bf" /><br><br>
 
-⤿ Socially Awkward And Can Come Off As Dry At First , But I'm Trying My Best To Have A Good First Impression ! I Really Enjoy Being Accompanied Despite Having Social Anxiety . I Tend To Lack Empathy , And I Can Be A Selfish Person Sometimes , But Please Don't Take It To Heart , I Don't Intend On Hurting Anybody . It's Just Something I Formed As A Defense Mechanism , You're Not To Blame At All . Every Compliment I Recieve For My Skins Are Heavily Appreciated , It Cheers Me Up So So Much . (⁠ㆁ⁠ω⁠ㆁ⁠)
+⤿ I Really Enjoy Being Accompanied Despite Having Social Anxiety . I Tend To Lack Empathy , And I Can Be A Selfish Person Sometimes , But Please Don't Take It To Heart , I Don't Intend On Hurting Anybody . It's Just Something I Formed As A Defense Mechanism , You're Not To Blame At All . Every Compliment I Recieve For My Skins Are Heavily Appreciated , It Cheers Me Up So So Much . (⁠ㆁ⁠ω⁠ㆁ⁠)
 <br><br>
 <img src="https://github.com/user-attachments/assets/ff05c0d0-a66c-4fd8-9f49-410d5fe31db2" />
 INFJ ,, 4teen!! ;
@@ -33,12 +33,12 @@ As Of Right Now , My Main Fandoms Are : Harry Potter , Demon Slayer , Jujutsu Ka
 
 <br><br>
 
-<img src="https://github.com/user-attachments/assets/6e995580-9c6c-4d75-962f-ab5cc7eb22a2" />No DNI , I Block Freely And I Don't Really Care About What People Like As Long As They Don't Involve Me In Dramas That They Get In , I Am No Person To Judge !! I Am Intending To Remake Both My StrawPage And Rentry , Both Are Currently To Be Remade.
+<img src="https://github.com/user-attachments/assets/6e995580-9c6c-4d75-962f-ab5cc7eb22a2" />No DNI , I Block Freely And I Don't Really Care About What People Like As Long As They Don't Involve Me In Dramas That They Get In , I Am No Person To Judge !! I Am Intending To Remake Both My StrawPage And Rentry
 I Am Heavily Passionate About My Interests , Please Feel Free To Ask About Them , I'll Always Yap About Them Happily ! I Don't Use Nor Need Tonetags , But Please , Tell Me If I Should Use Them Around You ! (⁠｡⁠･⁠ω⁠･⁠｡⁠)⁠ﾉ⁠♡
 
 <img src="https://github.com/user-attachments/assets/d1d75896-27a6-410a-8517-13605306a9bf" /><br><br>
 
-<img src="https://github.com/user-attachments/assets/576856bb-d20c-4f24-8500-d11a47d336ce" />Fyi , If I See You Copying / Posting My Skins , I Will NOT Jump You , But It's Guaranteed That I Or My Close Oomfs will Confront You . I Don't Think Jumping Someone Over A Skin Is A Mature Way Of Acting , So I Prefer Communication Over Fights . My Style Isn't Consistent , As I Usually Color My Skins Depending On The Character & I Also Use Color Palettes From Pinterest . Though , MOST Of My Skins Are Bright , My Older Skins Are Also Rather Darker Colored , So When You See Me Using A Dark Toned Pone , It Must Be One Of My Older Skins ^_^
+<img src="https://github.com/user-attachments/assets/576856bb-d20c-4f24-8500-d11a47d336ce" />If I See You Copying / Posting My Skins , I Will NOT Jump You , But It's Guaranteed That I Or My Close Oomfs will Confront You . I Don't Think Jumping Someone Over A Skin Is A Mature Way Of Acting , So I Prefer Communication Over Fights . My Style Isn't Consistent , As I Usually Color My Skins Depending On The Character & I Also Use Color Palettes From Pinterest . Though , MOST Of My Skins Are Bright , My Older Skins Are Also Rather Darker Colored , So When You See Me Using A Dark Toned Pone , It Must Be One Of My Older Skins ^_^
 
 <img src="https://github.com/user-attachments/assets/eca3c080-38de-4558-a307-4f8209662b8c" /><br><br>
 
