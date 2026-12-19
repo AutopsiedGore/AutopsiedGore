@@ -49,7 +49,24 @@ As Of Right Now , My Main Fandoms Are : Harry Potter , Blue Eye Samurai , Demon 
 I See Satoru As My Big Brother And He's Very Dear To Me (⁠≧⁠▽⁠≦⁠) (yeag.. evn if I sometimes slander him I'm jsut jokinh ok i lov him) , I Also Relate To Suguru , Obanai , Douma , Chishiya And Inumaki A Llt , They Bring So So Much Comfort To Me Because Of How Much They Remind Me Of Myself Personality , Mental Health Or Backround-Wise As These Chars Have Been Helping Me Alot Ever Since My Mental Health's Been Terrible . I Pretty Much Sit Literally Anywhere As I Trabel From Spot To Spot , But My Usual Spot Is The Big Pine Tree Right Above The Market ! 
 ・ ・ 
 <br><br>
-✦︎ Hantengu Clones (mainly Aizetsu) and Choso Yumeshipper & Satoru Gojo familial yume (big brother) (⁠ ◜⁠‿⁠◝⁠ )
+
+<details>
+<summary><strong>✦︎ F / o list! (⁠ ◜⁠‿⁠◝⁠ )</strong></summary>
+
+<br>
+
+**F / Os:**
+
+- Choso ( JJK )
+- Suguru Geto ( JJK )
+- Aizetsu ( Demon Slayer )
+- Mizu ( Blue Eye Samurai )
+- Finx ( Brawl Stars )
+- Larry & Lawrie ( Brawl Stars )
+- The Knocker ( Minecraft )
+
+</details>
+
 <br><br>
 <br><br>
 <img src="https://github.com/user-attachments/assets/d1d75896-27a6-410a-8517-13605306a9bf" /><br><br>
