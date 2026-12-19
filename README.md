@@ -49,11 +49,10 @@ I Am Intending To Remake Both My StrawPage And Rentry
 
 <img src="https://github.com/user-attachments/assets/576856bb-d20c-4f24-8500-d11a47d336ce" />If I See You Copying / Posting My Skins , I Will NOT Jump You , But It's Guaranteed That I Or My Close Oomfs will Confront You . I Don't Think Jumping Someone Over A Skin Is A Mature Way Of Acting , Hence I Prefer Proper Communication . 
 
-My Style Isn't Consistent , As I Usually Color My Skins Depending On The Character & I Also Use Color Palettes From Pinterest . Though , MOST Of My Skins Are Bright , My Older Skins Are Also Rather Darker Colored , So When You See Me Using A Dark Toned Pone , It Must Be One Of My Older Skins ^_^
+My Style Isn't Consistent , As I Usually Color My Skins Depending On The Character & I Also Use Color Palettes From Pinterest . Though , MOST Of My Skins Are Bright , My Older Skins Are Also Rather Darker Colored , So When You See Me Using A Dark Toned Pone , It Must Be One Of My Older Skins ^_^ <img src="https://github.com/user-attachments/assets/eca3c080-38de-4558-a307-4f8209662b8c" /><br><br>
 
-<img src="https://github.com/user-attachments/assets/eca3c080-38de-4558-a307-4f8209662b8c" /><br><br>
-<img width="20" height="20" alt="1000040134" src="https://github.com/user-attachments/assets/8046e596-1c5c-4aec-839f-4ba80ddabe67" />
 
+<img width="20" height="20" alt="1000040133" src="https://github.com/user-attachments/assets/34462070-9be6-460c-b31a-5553fda4ff5d" />
 I See Satoru As My Big Brother And He's Very Dear To Me (⁠≧⁠▽⁠≦⁠) (yeag.. evn if I sometimes slander him I'm jsut jokinh ok i lov him) , I Also Relate To Suguru , Obanai , Douma , Chishiya And Inumaki A Lot , They Bring So So Much Comfort To Me Because Of How Much They Remind Me Of Myself Personality , Mental Health Or Backround-Wise As These Chars Have Been Helping Me Alot Ever Since My Mental Health's Been Terrible . 
 
 I Pretty Much Sit Literally Anywhere As I Travel From Spot To Spot , But My Usual Spot Is The Big Pine Tree Right Above The Market ! 
