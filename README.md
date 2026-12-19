@@ -1,4 +1,3 @@
-messy asf , rmk in progress!
 <div align="center"><img src="https://komarev.com/ghpvc/?username=AutopsiedGore&label=Lotuses&color=A14F4B&style=flat" alt="Lotuses" /><br><br>
 
 <img src="https://github.com/user-attachments/assets/268362e7-8d2d-48f8-bd09-f55e6dd22dc5" /><br><br>
@@ -46,7 +45,9 @@ As Of Right Now , My Main Fandoms Are : Harry Potter , Blue Eye Samurai , Demon 
 
 <img src="https://github.com/user-attachments/assets/eca3c080-38de-4558-a307-4f8209662b8c" /><br><br>
 
-I See Satoru As My Big Brother And He's Very Dear To Me (⁠≧⁠▽⁠≦⁠) (yeag.. evn if I sometimes slander him I'm jsut jokinh ok i lov him) , I Also Relate To Suguru , Obanai , Douma , Chishiya And Inumaki A Llt , They Bring So So Much Comfort To Me Because Of How Much They Remind Me Of Myself Personality , Mental Health Or Backround-Wise As These Chars Have Been Helping Me Alot Ever Since My Mental Health's Been Terrible . I Pretty Much Sit Literally Anywhere As I Trabel From Spot To Spot , But My Usual Spot Is The Big Pine Tree Right Above The Market ! 
+I See Satoru As My Big Brother And He's Very Dear To Me (⁠≧⁠▽⁠≦⁠) (yeag.. evn if I sometimes slander him I'm jsut jokinh ok i lov him) , I Also Relate To Suguru , Obanai , Douma , Chishiya And Inumaki A Lot , They Bring So So Much Comfort To Me Because Of How Much They Remind Me Of Myself Personality , Mental Health Or Backround-Wise As These Chars Have Been Helping Me Alot Ever Since My Mental Health's Been Terrible . 
+
+I Pretty Much Sit Literally Anywhere As I Travel From Spot To Spot , But My Usual Spot Is The Big Pine Tree Right Above The Market ! 
 ・ ・ 
 <br><br>
 
