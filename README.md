@@ -51,8 +51,8 @@ I Really Really Luv Matching And Making Skins For My Oomfs , It Brings Alot Of C
 My Style Isn't Consistent , As I Usually Color My Skins Depending On The Character & I Also Use Color Palettes From Pinterest . Though , MOST Of My Skins Are Bright , My Older Skins Are Also Rather Darker Colored , So When You See Me Using A Dark Toned Pone , It Must Be One Of My Older Skins ^_^
 
 <img src="https://github.com/user-attachments/assets/eca3c080-38de-4558-a307-4f8209662b8c" /><br><br>
+<img width="20" height="20" alt="1000040134" src="https://github.com/user-attachments/assets/8046e596-1c5c-4aec-839f-4ba80ddabe67" />
 
-<img width="20" height="20" alt="1000040132" src="https://github.com/user-attachments/assets/25b4628b-372d-4779-9113-d71532003a71" />
 I See Satoru As My Big Brother And He's Very Dear To Me (⁠≧⁠▽⁠≦⁠) (yeag.. evn if I sometimes slander him I'm jsut jokinh ok i lov him) , I Also Relate To Suguru , Obanai , Douma , Chishiya And Inumaki A Lot , They Bring So So Much Comfort To Me Because Of How Much They Remind Me Of Myself Personality , Mental Health Or Backround-Wise As These Chars Have Been Helping Me Alot Ever Since My Mental Health's Been Terrible . 
 
 I Pretty Much Sit Literally Anywhere As I Travel From Spot To Spot , But My Usual Spot Is The Big Pine Tree Right Above The Market ! 
