@@ -76,6 +76,32 @@ I Pretty Much Sit Literally Anywhere As I Travel From Spot To Spot , But My Usua
 
 </details>
 
+
+<details>
+<summary><strong>Kins⠀(⁠｡⁠･⁠ω⁠･⁠｡⁠)⁠ﾉ⁠♡</strong></summary>
+
+<br>
+
+- Nam - Gyu ∣ Squid Game
+- Chishiya Shuntaro (Manga) ∣ Alice In Borderland
+- Toge Inumaki ∣ Jujutsu Kaisen
+- Geto Suguru ∣ Jujutsu Kaisen
+- Yu Haibara ∣ Jujutsu Kaisen
+- Pilby ∣ Regretevator
+- Jun - Hee ∣ Squid Game
+- No - Eul ∣ Squid Game
+- Sae - Byeok ∣ Squid Game
+- Iguro Obanai ∣ Demon Slayer
+- Douma ∣ Demon Slayer
+- Rengoku Kyojuro ∣ Demon Slayer
+- Harry Potter, Ronald Weasley, Severus Snape ∣ Harry Potter
+- Streber ∣ Spooky Month
+- Colette ∣ Brawl Stars
+- Melodie ∣ Brawl Stars
+
+</details>
+
+
 <br><br>
 <br><br>
 <img src="https://github.com/user-attachments/assets/d1d75896-27a6-410a-8517-13605306a9bf" /><br><br>
