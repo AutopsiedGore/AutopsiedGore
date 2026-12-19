@@ -23,8 +23,10 @@ Feel Free To Interact Or Cuddle Anytime (⁠.⁠ ❛⁠ ᴗ⁠ ❛⁠.⁠)
 <br><br>
 <img src="https://github.com/user-attachments/assets/94b1bd3b-1044-4955-9265-dafebebcd265" /><img  src="https://github.com/user-attachments/assets/d1d75896-27a6-410a-8517-13605306a9bf" /><br><br>
 
-⤿ I Really Enjoy Being Accompanied Despite Having Social Anxiety . I Tend To Lack Empathy , And I Can Be A Selfish Person Sometimes , But Please Don't Take It To Heart , I Don't Intend On Hurting Anybody . It's Just Something I Formed As A Defense Mechanism , You're Not To Blame At All . Every Compliment I Recieve For My Skins Are Heavily Appreciated , It Cheers Me Up So So Much . (⁠ㆁ⁠ω⁠ㆁ⁠)
+<img width="20" height="20" alt="1000040127" src="https://github.com/user-attachments/assets/fc8d5411-58da-4e88-91d7-cb8a7fe7d7b1" />
+ I Really Enjoy Being Accompanied Despite Having Social Anxiety . I Tend To Lack Empathy , And I Can Be A Selfish Person Sometimes , But Please Don't Take It To Heart , I Don't Intend On Hurting Anybody . It's Just Something I Formed As A Defense Mechanism , You're Not To Blame At All . Every Compliment I Recieve For My Skins Are Heavily Appreciated , It Cheers Me Up So So Much . (⁠ㆁ⁠ω⁠ㆁ⁠)
 
+<img width="20" height="20" alt="1000040128" src="https://github.com/user-attachments/assets/9e290031-0338-4883-9f96-e7d09e39d5da" />
 I Am Heavily Passionate About My Interests , Please Feel Free To Ask About Them , I'll Always Yap About Them Happily ! I Don't Use Nor Need Tonetags , But Please , Tell Me If I Should Use Them Around You ! (⁠｡⁠･⁠ω⁠･⁠｡⁠)⁠ﾉ⁠♡
 <br><br>
 <img src="https://github.com/user-attachments/assets/ff05c0d0-a66c-4fd8-9f49-410d5fe31db2" />
@@ -35,10 +37,12 @@ I Am Heavily Passionate About My Interests , Please Feel Free To Ask About Them 
 
 <img src="https://github.com/user-attachments/assets/4966fe4b-a463-4b6d-990e-a6d2948510c0" />
 
+<img width="20" height="20" alt="1000040129" src="https://github.com/user-attachments/assets/92462577-397f-47b0-8eb8-a115c0307ccd" />
 As Of Right Now , My Main Fandoms Are : Harry Potter , Blue Eye Samurai , Demon Slayer , Jujutsu Kaisen , Myth Of The Machine , Lackadaisy , Alice In Borderland , Creepypasta , Slendytubbies , MiniWorld CREATA ( I Miss The Amount Of Players It Had Back In 2019 - 2021 ) , WildCraft And 8 : 11 ! ;; I Am In Plenty Of Fandoms Though , So Feel Free To Check Them Out On My Strawpage Or Rentry! I Recommend Reading My Pronouns.cc Page Especially .
 
 I Like Reading , Like A LOT . I Have Read About More than 1k Books In 3 Years . 
 
+<img width="20" height="20" alt="1000040130" src="https://github.com/user-attachments/assets/8d4d50d1-3746-4163-9013-76f05e0aef89" />
 I Really Really Luv Matching And Making Skins For My Oomfs , It Brings Alot Of Comfort To Me . If You See Me , Don't Hesitate To Sit , Cuddle Or Talk To Me , I Really Luhv Interactions And I Have A Huge Cuddle / Snuggle Comfort ^_^
 
 <br><br>
