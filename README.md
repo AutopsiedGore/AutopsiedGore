@@ -16,7 +16,8 @@ INFJ , 4teen :: Hungarian , sx146 !!<br><br>
 
 <img src="https://github.com/user-attachments/assets/ab2f10c9-a136-4d39-9556-0ab893449827" />I Really REALLY Love History , I Am Such A Nerd About It !! Multishipper , Also Yuji x Yuta And Genya x Tanjiro #1 Lover Hehahahheh .. I Luhv Literature , Criminology And Geography .
 
-HUUUGE Seal , Ferret , Giant Anteater , African Painted Dog And Snow Leopard Enthusiast ! 
+<img width="20" height="20" alt="1000040126" src="https://github.com/user-attachments/assets/bda855f0-9d7a-4bd9-82c2-96ff8a00bcff" />
+HUGE ( Leopard ) Seal , Ferret , Giant Anteater , African Painted Dog And Snow Leopard Enthusiast ! 
 
 Feel Free To Interact Or Cuddle Anytime (⁠.⁠ ❛⁠ ᴗ⁠ ❛⁠.⁠)
 <br><br>
