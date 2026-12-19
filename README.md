@@ -31,7 +31,7 @@ I Am Heavily Passionate About My Interests , Please Feel Free To Ask About Them 
 <img src="https://github.com/user-attachments/assets/940680d1-e11f-476c-86b7-951bfd6812cb" /><br><br>
 
 <img width="20" height="20" alt="1000040129" src="https://github.com/user-attachments/assets/92462577-397f-47b0-8eb8-a115c0307ccd" />
-As Of Right Now , My Main Fandoms Are : Harry Potter , Blue Eye Samurai , Demon Slayer , Jujutsu Kaisen , Myth Of The Machine , Lackadaisy , Alice In Borderland , Creepypasta , Slendytubbies , MiniWorld CREATA ( I Miss The Amount Of Players It Had Back In 2019 - 2021  Tho I'm Mostly Active In The Chinese / Original Ver By Now ) , WildCraft And 8 : 11 ! ;; I Am In Plenty Of Fandoms Though , So Feel Free To Check Them Out On My Strawpage Or Rentry! I Recommend Reading My Pronouns.cc Page Especially .
+As Of Right Now , My Main Fandoms Are : Harry Potter , Blue Eye Samurai , Demon Slayer , Jujutsu Kaisen , Myth Of The Machine , Lackadaisy , Alice In Borderland , Creepypasta , Slendytubbies , MiniWorld CREATA ( I Miss The Amount Of Players It Had Back In 2019 - 2021  Tho I'm Mostly Active In The Chinese / Original Ver By Now ) , WildCraft And 8 : 11 ! ;; I Am In Plenty Of Fandoms Though , So Feel Free To Check Them Out On My Strawpage Or Pronouns.cc Page .
 
 I Like Reading , Like A LOT . I Have Read About More than 1k Books In 3 Years . 
 
