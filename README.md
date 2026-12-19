@@ -39,9 +39,10 @@ I Like Reading , Like A LOT . I Have Read About More than 1k Books In 3 Years .
 I Really Really Luv Matching And Making Skins For My Oomfs , It Brings Alot Of Comfort To Me . If You See Me , Don't Hesitate To Sit , Cuddle Or Talk To Me , I Really Luhv Interactions And I Have A Huge Cuddle / Snuggle Comfort ^_^
 
 <br><br>
+<img width="20" height="20" alt="1000040134" src="https://github.com/user-attachments/assets/afd3346b-2d06-454d-9ba6-39acd2c9b43f" />
+No DNI , I Block Freely And I Don't Really Care About What People Like As Long As They Don't Involve Me In Dramas That They Get In Or If it Doesn't Cause Any real Harm To Anybody , I Am No Person To Judge ! 
 
-<img width="20" height="20" alt="1000040131" src="https://github.com/user-attachments/assets/4e083fe1-515d-4913-ae6a-83f8becfb373" />
-/>No DNI , I Block Freely And I Don't Really Care About What People Like As Long As They Don't Involve Me In Dramas That They Get In , I Am No Person To Judge !! I Am Intending To Remake Both My StrawPage And Rentry
+I Am Intending To Remake Both My StrawPage And Rentry
 
 
 <img src="https://github.com/user-attachments/assets/d1d75896-27a6-410a-8517-13605306a9bf" /><br><br>
