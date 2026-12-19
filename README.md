@@ -64,16 +64,17 @@ I Pretty Much Sit Literally Anywhere As I Travel From Spot To Spot , But My Usua
 
 <br>
 
-**F / Os:**
+**All Sharing!**
 
-- Choso ( JJK )
-- Suguru Geto ( JJK )
-- Aizetsu ( Demon Slayer )
-- Mizu ( Blue Eye Samurai )
-- Finx ( Brawl Stars )
-- Larry & Lawrie ( Brawl Stars )
-- The Knocker ( Minecraft )
-- Harry Potter 
+- Choso ∣ JJK
+- Suguru Geto ∣ JJK
+- Aizetsu ∣ Demon Slayer
+- Mizu ∣ Blue Eye Samurai
+- Finx ∣ Brawl Stars
+- Larry & Lawrie ∣ Brawl Stars
+- The Knocker ∣ Minecraft
+- Harry Potter
+- B. Zuka ∣ Phighting !
 
 </details>
 
@@ -85,16 +86,16 @@ I Pretty Much Sit Literally Anywhere As I Travel From Spot To Spot , But My Usua
 
 - Nam - Gyu ∣ Squid Game
 - Chishiya Shuntaro (Manga) ∣ Alice In Borderland
-- Toge Inumaki ∣ Jujutsu Kaisen
-- Geto Suguru ∣ Jujutsu Kaisen
-- Yu Haibara ∣ Jujutsu Kaisen
+- Toge Inumaki ∣ JJK
+- Geto Suguru ∣ JJK
+- Yu Haibara ∣ JJK
 - Pilby ∣ Regretevator
 - Jun - Hee ∣ Squid Game
 - No - Eul ∣ Squid Game
 - Sae - Byeok ∣ Squid Game
-- Iguro Obanai ∣ Demon Slayer
-- Douma ∣ Demon Slayer
-- Rengoku Kyojuro ∣ Demon Slayer
+- Iguro Obanai ∣ Kny
+- Douma ∣ Kny
+- Rengoku Kyojuro ∣ Kny
 - Harry Potter, Ronald Weasley ∣ Harry Potter
 - Streber ∣ Spooky Month
 - Colette ∣ Brawl Stars
