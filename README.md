@@ -26,8 +26,8 @@ Feel Free To Interact Or Cuddle Anytime (⁠.⁠ ❛⁠ ᴗ⁠ ❛⁠.⁠)
 <img width="20" height="20" alt="1000040127" src="https://github.com/user-attachments/assets/fc8d5411-58da-4e88-91d7-cb8a7fe7d7b1" />
  I Really Enjoy Being Accompanied Despite Having Social Anxiety . I Tend To Lack Empathy , And I Can Be A Selfish Person Sometimes , But Please Don't Take It To Heart , I Don't Intend On Hurting Anybody . It's Just Something I Formed As A Defense Mechanism , You're Not To Blame At All . Every Compliment I Recieve For My Skins Are Heavily Appreciated , It Cheers Me Up So So Much . (⁠ㆁ⁠ω⁠ㆁ⁠)
 
-<img width="20" height="20" alt="1000040128" src="https://github.com/user-attachments/assets/9e290031-0338-4883-9f96-e7d09e39d5da" />
-I Am Heavily Passionate About My Interests , Please Feel Free To Ask About Them , I'll Always Yap About Them Happily ! I Don't Use Nor Need Tonetags , But Please , Tell Me If I Should Use Them Around You ! (⁠｡⁠･⁠ω⁠･⁠｡⁠)⁠ﾉ⁠♡
+<br><br><img width="20" height="20" alt="1000040128" src="https://github.com/user-attachments/assets/9e290031-0338-4883-9f96-e7d09e39d5da" />
+I Am Heavily Passionate About My Interests , Please Feel Free To Ask About Them , I'll Always Yap About Them Happily ! I Don't Use Nor Need Tonetags , But Please , Tell Me If I Should Use Them Around You ! (⁠｡⁠･⁠ω⁠･⁠｡⁠)⁠ﾉ⁠♡/><br><br>
 <br><br>
 <img src="https://github.com/user-attachments/assets/ff05c0d0-a66c-4fd8-9f49-410d5fe31db2" />
 
