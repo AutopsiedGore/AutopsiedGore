@@ -40,7 +40,8 @@ I Really Really Luv Matching And Making Skins For My Oomfs , It Brings Alot Of C
 
 <br><br>
 
-<img src="https://github.com/user-attachments/assets/6e995580-9c6c-4d75-962f-ab5cc7eb22a2" />No DNI , I Block Freely And I Don't Really Care About What People Like As Long As They Don't Involve Me In Dramas That They Get In , I Am No Person To Judge !! I Am Intending To Remake Both My StrawPage And Rentry
+<img width="20" height="20" alt="1000040131" src="https://github.com/user-attachments/assets/4e083fe1-515d-4913-ae6a-83f8becfb373" />
+/>No DNI , I Block Freely And I Don't Really Care About What People Like As Long As They Don't Involve Me In Dramas That They Get In , I Am No Person To Judge !! I Am Intending To Remake Both My StrawPage And Rentry
 
 
 <img src="https://github.com/user-attachments/assets/d1d75896-27a6-410a-8517-13605306a9bf" /><br><br>
@@ -51,6 +52,7 @@ My Style Isn't Consistent , As I Usually Color My Skins Depending On The Charact
 
 <img src="https://github.com/user-attachments/assets/eca3c080-38de-4558-a307-4f8209662b8c" /><br><br>
 
+<img width="20" height="20" alt="1000040132" src="https://github.com/user-attachments/assets/25b4628b-372d-4779-9113-d71532003a71" />
 I See Satoru As My Big Brother And He's Very Dear To Me (⁠≧⁠▽⁠≦⁠) (yeag.. evn if I sometimes slander him I'm jsut jokinh ok i lov him) , I Also Relate To Suguru , Obanai , Douma , Chishiya And Inumaki A Lot , They Bring So So Much Comfort To Me Because Of How Much They Remind Me Of Myself Personality , Mental Health Or Backround-Wise As These Chars Have Been Helping Me Alot Ever Since My Mental Health's Been Terrible . 
 
 I Pretty Much Sit Literally Anywhere As I Travel From Spot To Spot , But My Usual Spot Is The Big Pine Tree Right Above The Market ! 
