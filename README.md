@@ -33,7 +33,7 @@ I Am Heavily Passionate About My Interests , Please Feel Free To Ask About Them 
 
 <img src="https://github.com/user-attachments/assets/4966fe4b-a463-4b6d-990e-a6d2948510c0" />
 
-As Of Right Now , My Main Fandoms Are : Harry Potter , Demon Slayer , Jujutsu Kaisen , Myth Of The Machine , Lackadaisy , Alice In Borderland , Creepypasta , Slendytubbies , MiniWorld CREATA ( I Miss The Amount Of Players It Had Back In 2019 - 2021 ) , WildCraft And 8 : 11 ! ;; I Am In Plenty Of Fandoms Though , So Feel Free To Check Them Out On My Strawpage Or Rentry! I Recommend Reading My Pronouns.cc Page Especially . I Like Reading , Like A LOT . I Have Read About More than 1k Books In 3 Years . I Really Really Luv Matching And Making Skins For My Oomfs , It Brings Alot Of Comfort To Me . If You See Me , Don't Hesitate To Sit , Cuddle Or Talk To Me , I Really Luhv Interactions And I Have A Huge Cuddle / Snuggle Comfort ^_^
+As Of Right Now , My Main Fandoms Are : Harry Potter , Blue Eye Samurai , Demon Slayer , Jujutsu Kaisen , Myth Of The Machine , Lackadaisy , Alice In Borderland , Creepypasta , Slendytubbies , MiniWorld CREATA ( I Miss The Amount Of Players It Had Back In 2019 - 2021 ) , WildCraft And 8 : 11 ! ;; I Am In Plenty Of Fandoms Though , So Feel Free To Check Them Out On My Strawpage Or Rentry! I Recommend Reading My Pronouns.cc Page Especially . I Like Reading , Like A LOT . I Have Read About More than 1k Books In 3 Years . I Really Really Luv Matching And Making Skins For My Oomfs , It Brings Alot Of Comfort To Me . If You See Me , Don't Hesitate To Sit , Cuddle Or Talk To Me , I Really Luhv Interactions And I Have A Huge Cuddle / Snuggle Comfort ^_^
 
 <br><br>
 
