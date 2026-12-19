@@ -8,21 +8,25 @@ messy asf , rmk in progress!
 <img src="https://github.com/user-attachments/assets/085c5a15-52ad-4a47-a471-d346ee805259" /><br><br><br>
 
 <img src="https://github.com/user-attachments/assets/2a41fa78-4575-40ea-babd-bcffe9dc9623" alt="Decoration" />
-ᛝ <strong>They</strong> 𝜗 Anyᛝ
+<strong>Any</strong> Prns
 <img src="https://github.com/user-attachments/assets/a6794ac4-82c8-4f40-bbb2-0572933410f1" alt="Decoration" /><br><br>
+<img src="https://github.com/user-attachments/assets/cfb453d1-4997-4735-8bad-a87269617da6" />
+/ 
+<img src="https://github.com/user-attachments/assets/e74307dc-474b-41ff-b547-ee3994eb96b3" />
+INFJ , 4teen :: Hungarian , sx146 !!<br><br>
+
+<img src="https://github.com/user-attachments/assets/ab2f10c9-a136-4d39-9556-0ab893449827" />I Really REALLY Love History , I Am Such A Nerd About It !! Multishipper , Also Yuji x Yuta And Genya x Tanjiro #1 Lover Hehahahheh .. I Luhv Literature , Criminology And Geography Too ! 
 
 Feel Free To Interact Or Cuddle Anytime (⁠.⁠ ❛⁠ ᴗ⁠ ❛⁠.⁠)
 <br><br>
 <img src="https://github.com/user-attachments/assets/94b1bd3b-1044-4955-9265-dafebebcd265" /><img  src="https://github.com/user-attachments/assets/d1d75896-27a6-410a-8517-13605306a9bf" /><br><br>
 
 ⤿ I Really Enjoy Being Accompanied Despite Having Social Anxiety . I Tend To Lack Empathy , And I Can Be A Selfish Person Sometimes , But Please Don't Take It To Heart , I Don't Intend On Hurting Anybody . It's Just Something I Formed As A Defense Mechanism , You're Not To Blame At All . Every Compliment I Recieve For My Skins Are Heavily Appreciated , It Cheers Me Up So So Much . (⁠ㆁ⁠ω⁠ㆁ⁠)
+
+I Am Heavily Passionate About My Interests , Please Feel Free To Ask About Them , I'll Always Yap About Them Happily ! I Don't Use Nor Need Tonetags , But Please , Tell Me If I Should Use Them Around You ! (⁠｡⁠･⁠ω⁠･⁠｡⁠)⁠ﾉ⁠♡
 <br><br>
 <img src="https://github.com/user-attachments/assets/ff05c0d0-a66c-4fd8-9f49-410d5fe31db2" />
-INFJ ,, 4teen!! ;
-<img src="https://github.com/user-attachments/assets/cfb453d1-4997-4735-8bad-a87269617da6" />
-/ 
-<img src="https://github.com/user-attachments/assets/e74307dc-474b-41ff-b547-ee3994eb96b3" />
-:: Hungarian , sx146 !!<br><br>
+
 
 <img src="https://github.com/user-attachments/assets/940680d1-e11f-476c-86b7-951bfd6812cb" /><br><br>
 
@@ -34,7 +38,7 @@ As Of Right Now , My Main Fandoms Are : Harry Potter , Demon Slayer , Jujutsu Ka
 <br><br>
 
 <img src="https://github.com/user-attachments/assets/6e995580-9c6c-4d75-962f-ab5cc7eb22a2" />No DNI , I Block Freely And I Don't Really Care About What People Like As Long As They Don't Involve Me In Dramas That They Get In , I Am No Person To Judge !! I Am Intending To Remake Both My StrawPage And Rentry
-I Am Heavily Passionate About My Interests , Please Feel Free To Ask About Them , I'll Always Yap About Them Happily ! I Don't Use Nor Need Tonetags , But Please , Tell Me If I Should Use Them Around You ! (⁠｡⁠･⁠ω⁠･⁠｡⁠)⁠ﾉ⁠♡
+
 
 <img src="https://github.com/user-attachments/assets/d1d75896-27a6-410a-8517-13605306a9bf" /><br><br>
 
@@ -47,7 +51,6 @@ I See Satoru As My Big Brother And He's Very Dear To Me (⁠≧⁠▽⁠≦⁠) 
 <br><br>
 ✦︎ Hantengu Clones (mainly Aizetsu) and Choso Yumeshipper & Satoru Gojo familial yume (big brother) (⁠ ◜⁠‿⁠◝⁠ )
 <br><br>
-<img src="https://github.com/user-attachments/assets/ab2f10c9-a136-4d39-9556-0ab893449827" />I Really REALLY Love History , I Am Such A Nerd About It !! Multishipper , Also Yuji x Yuta And Genya x Tanjiro #1 Lover Hehahahheh .. I Luhv Literature , Criminology And Geography Too ! 
 <br><br>
 <img src="https://github.com/user-attachments/assets/d1d75896-27a6-410a-8517-13605306a9bf" /><br><br>
 <a href="https://github.com/kittinan/spotify-github-profile">
