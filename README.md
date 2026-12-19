@@ -95,7 +95,7 @@ I Pretty Much Sit Literally Anywhere As I Travel From Spot To Spot , But My Usua
 - Iguro Obanai ∣ Demon Slayer
 - Douma ∣ Demon Slayer
 - Rengoku Kyojuro ∣ Demon Slayer
-- Harry Potter, Ronald Weasley, Severus Snape ∣ Harry Potter
+- Harry Potter, Ronald Weasley ∣ Harry Potter
 - Streber ∣ Spooky Month
 - Colette ∣ Brawl Stars
 - Melodie ∣ Brawl Stars
