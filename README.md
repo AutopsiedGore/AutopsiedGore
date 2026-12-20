@@ -64,7 +64,7 @@ I Pretty Much Sit Literally Anywhere As I Travel From Spot To Spot , But My Usua
 
 <br>
 
-**All Sharing!**
+**All Sharing! if you're a dbl and feel uncomf around doubles, feel free to block! i don't bring up my yumes much, but i don't want wny1 to be uncomfortable around me.**
 
 - Choso ∣ JJK
 - Suguru Geto ∣ JJK
