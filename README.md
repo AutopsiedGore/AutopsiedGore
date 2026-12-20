@@ -55,7 +55,9 @@ My Style Isn't Consistent , As I Usually Color My Skins Depending On The Charact
 <img width="20" height="20" alt="1000040133" src="https://github.com/user-attachments/assets/34462070-9be6-460c-b31a-5553fda4ff5d" />
 I See Satoru As My Big Brother And He's Very Dear To Me (⁠≧⁠▽⁠≦⁠) (yeag.. evn if I sometimes slander him I'm jsut jokinh ok i lov him) , I Also Relate To Suguru , Obanai , Douma , Chishiya And Inumaki A Lot , They Bring So So Much Comfort To Me Because Of How Much They Remind Me Of Myself Personality , Mental Health Or Backround-Wise As These Chars Have Been Helping Me Alot Ever Since My Mental Health's Been Terrible . 
 
-I Pretty Much Sit Literally Anywhere As I Travel From Spot To Spot , But My Usual Spot Is The Big Pine Tree Right Above The Market ! 
+<br><br> I Pretty Much Sit Literally Anywhere As I Travel From Spot To Spot , But My Usual Spot Is The Big Pine Tree Right Above The Market !
+
+Ask If You Want To Roleplay , I Luv Doing So ! I Usually Play Wcue Or Any Other Rp Games , As They're Really Fun For Me :3 I Especially Luv People Who Can Portray The Characters Perfectly ! 
 ・ ・ 
 <br><br>
 
@@ -64,7 +66,7 @@ I Pretty Much Sit Literally Anywhere As I Travel From Spot To Spot , But My Usua
 
 <br>
 
-**All Sharing! if you're a dbl and feel uncomf around doubles, feel free to block! i don't bring up my yumes much, but i don't want wny1 to be uncomfortable around me.**
+**All Sharing! if you're a double and feel uncomfortable around doubles, feel free to block! i don't bring up my yumes much, but i don't want anyone being uncomfortable around me.**
 
 - Choso ∣ JJK
 - Suguru Geto ∣ JJK
