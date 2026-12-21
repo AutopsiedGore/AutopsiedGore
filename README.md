@@ -53,7 +53,9 @@ My Style Isn't Consistent , As I Usually Color My Skins Depending On The Charact
 
 
 <img width="20" height="20" alt="1000040133" src="https://github.com/user-attachments/assets/34462070-9be6-460c-b31a-5553fda4ff5d" />
-I See Satoru As My Big Brother And He's Very Dear To Me (⁠≧⁠▽⁠≦⁠) (yeag.. evn if I sometimes slander him I'm jsut jokinh ok i lov him) , I Also Relate To Suguru , Obanai , Douma , Chishiya And Inumaki A Lot , They Bring So So Much Comfort To Me Because Of How Much They Remind Me Of Myself Personality , Mental Health Or Backround-Wise As These Chars Have Been Helping Me Alot Ever Since My Mental Health's Been Terrible . 
+I See Satoru As My Big Brother And He's Very Dear To Me (⁠≧⁠▽⁠≦⁠) (yeag.. evn if I sometimes slander him I'm jsut jokinh ok i lov him) , I Dislike It When People Make Him An Obsessed Freak Towards Sugu / Makes Toru Evolve Only Around Him , Same Goes The Other Way Around , Too ! Their Characters Mean SO Much To Me .
+
+I Also Relate To Suguru , Obanai , Douma , Chishiya And Inumaki A Lot , They Bring So So Much Comfort To Me Because Of How Much They Remind Me Of Myself Personality , Mental Health Or Backround-Wise As These Chars Have Been Helping Me Alot Ever Since My Mental Health's Been Terrible . 
 
 <br><br> I Pretty Much Sit Literally Anywhere As I Travel From Spot To Spot , But My Usual Spot Is The Big Pine Tree Right Above The Market !
 
