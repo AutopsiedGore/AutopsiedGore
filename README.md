@@ -101,7 +101,7 @@ Ask If You Want To Roleplay , I Luv Doing So ! I Usually Play Wcue Or Any Other 
 - Douma ∣ Kny
 - Rengoku Kyojuro ∣ Kny
 - Harry Potter, Ronald Weasley ∣ Harry Potter
-- Rui ∣ Demon Slayer
+- Rui ∣ Kny
 - Streber ∣ Spooky Month
 - Colette ∣ Brawl Stars
 - Melodie ∣ Brawl Stars
