@@ -101,6 +101,7 @@ Ask If You Want To Roleplay , I Luv Doing So ! I Usually Play Wcue Or Any Other 
 - Douma ∣ Kny
 - Rengoku Kyojuro ∣ Kny
 - Harry Potter, Ronald Weasley ∣ Harry Potter
+- Rui ∣ Demon Slayer
 - Streber ∣ Spooky Month
 - Colette ∣ Brawl Stars
 - Melodie ∣ Brawl Stars
@@ -118,7 +119,7 @@ Ask If You Want To Roleplay , I Luv Doing So ! I Usually Play Wcue Or Any Other 
 <img src="https://github.com/user-attachments/assets/01329d47-63db-4f7a-b496-8a232f0eb0cf" /><br><br>
 
 <img src="https://github.com/user-attachments/assets/9473c6fb-c336-4bdf-ad36-fd6b9efa313f" alt="Decoration" />
-<a href="https://autopsiedgore.atabook.org/">𝙖𝙩𝙖𝙗𝙤𝙤𝙠</a> ✦︎
+<a href="https://autopsiedgore.atabook.org/">新𝗯𝗼𝗼𝗸</a> ✦︎
 <a href="https://pronouns.cc/@AutopsiedGore">Prns.cc</a> ✦︎
 <a href="https://Anatopsy.straw.page">StrawPage</a>
 <img src="https://github.com/user-attachments/assets/9473c6fb-c336-4bdf-ad36-fd6b9efa313f" alt="Decoration" /><br><br>
