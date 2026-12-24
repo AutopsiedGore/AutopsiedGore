@@ -148,5 +148,5 @@ Ask If You Want To Roleplay , I Luv Doing So ! I Usually Play Wcue Or Any Other 
 
 <img width="1080" height="1387" alt="1000040328" src="https://github.com/user-attachments/assets/bd0c56e7-613e-495d-8a00-e3796a17154c" />
 
-I MEAN I GUESS.
+I MEAN I GUESS. awww Sugu you're so adorable too unfortunate both of you died this day 😭 😭 😭 😭 😭 
 
