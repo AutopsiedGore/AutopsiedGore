@@ -145,3 +145,8 @@ Ask If You Want To Roleplay , I Luv Doing So ! I Usually Play Wcue Or Any Other 
 <img width="1080" src="https://github.com/user-attachments/assets/25f84dc6-9b74-4fc4-8f04-ff008940e331" />
 
 </details>
+
+<img width="1080" height="1387" alt="1000040328" src="https://github.com/user-attachments/assets/bd0c56e7-613e-495d-8a00-e3796a17154c" />
+
+I MEAN I GUESS.
+
